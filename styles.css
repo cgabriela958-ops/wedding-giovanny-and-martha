@@ -124,9 +124,19 @@
   bottom: -50px;
   left: -50px;
   width: 200px;
-  /* transform: scaleX(-1); /* Espejo */
+  /* transform: scaleX(-1); <-- Borra o comenta esta línea */
   animation-delay: 3s;
 }
+
+/* Agrega esta nueva regla para la rama que te faltaba */
+.rama-izq-abajo {
+  bottom: 15%; /* La ponemos un poquito más arriba del borde inferior */
+  left: -60px;
+  width: 140px;
+  opacity: 0.9;
+  animation-delay: 4.5s;
+}
+
 
 /* ---------- ADORNOS EXTRA (Medio) ---------- */
 .ramo-der-arriba {
