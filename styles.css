@@ -154,6 +154,15 @@
   100% { transform: translateY(0px) rotate(0deg); }
 }
 
+/* Rama verde extra abajo a la izquierda */
+.rama-extra-abajo {
+  bottom: -30px;
+  left: 10%;
+  width: 180px;
+  transform: scaleY(-1) rotate(15deg); /* La volteamos verticalmente para que crezca hacia arriba */
+  animation-delay: 5s;
+}
+
 /* =========================================
    AJUSTES PARA CELULARES
    ========================================= */
