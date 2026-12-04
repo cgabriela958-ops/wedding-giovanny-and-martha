@@ -106,12 +106,13 @@
 }
 
 .lavanda-der-arriba {
-  top: -20px; 
-  right: -40px;
-  width: 200px; 
+  top: -50px;   /* Se sale por arriba */
+  right: -30px; /* Se pega a la derecha */
+  width: 180px; 
+  /* La rotamos para que caiga hacia abajo y a la izquierda */
+  transform: rotate(-20deg);
   animation-delay: 2s;
 }
-
 /* ---------- ESQUINAS INFERIORES ---------- */
 .ramo-der-abajo {
   bottom: -20px;
@@ -121,10 +122,10 @@
 }
 
 .lavanda-izq-abajo {
-  bottom: -20px;
-  left: -40px;
-  width: 180px;
-  transform: scaleX(-1); /* Efecto espejo */
+  bottom: -50px; /* La bajamos más para que se salga de la pantalla */
+  left: -50px;   /* La pegamos más a la izquierda */
+  width: 200px;
+  transform: scaleX(-1); 
   animation-delay: 3s;
 }
 
@@ -156,13 +157,13 @@
 
 /* Rama verde extra abajo a la izquierda */
 .rama-extra-abajo {
-  bottom: -30px;
-  left: 10%;
-  width: 180px;
-  transform: scaleY(-1) rotate(15deg); /* La volteamos verticalmente para que crezca hacia arriba */
+  bottom: -60px; /* Se sale por abajo */
+  left: -40px;   /* Se pega a la izquierda */
+  width: 160px;
+  /* La rotamos para que apunte hacia el centro de la pantalla */
+  transform: scaleY(-1) rotate(-30deg); 
   animation-delay: 5s;
 }
-
 /* =========================================
    AJUSTES PARA CELULARES
    ========================================= */
