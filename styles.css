@@ -203,16 +203,13 @@
   overflow: hidden; /* Para que si el colibrí se mueve, no dañe el diseño */
 }
 
-/* Estilos del colibrí */
 .adorno-colibri {
   position: absolute;
-  width: 140px; /* Tamaño del colibrí */
-  top: 10px; /* Distancia desde arriba */
-  right: 5%; /* Distancia desde la derecha (en porcentaje para que se adapte) */
+  width: 120px; 
+  top: 20px; 
+  right: 10%; /* Lo traemos más hacia el centro */
   z-index: 1;
-  pointer-events: none; /* No estorba los clics */
-  
-  /* Animación especial para el colibrí (más rápida y con balanceo) */
+  pointer-events: none; 
   animation: volar-colibri 6s ease-in-out infinite;
 }
 
