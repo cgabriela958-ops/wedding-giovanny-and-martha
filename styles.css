@@ -54,3 +54,35 @@
 
 /* Reproductor de música (oculto) */
 .yt-hidden{position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;pointer-events:none}
+
+
+/* Apertura del sobre: orden de las capas */
+.envelope.open {
+  isolation: isolate;
+  transform-style: flat;
+}
+
+.envelope.open .envelope-back {
+  z-index: 0;
+}
+
+.envelope.open .letter {
+  z-index: 3;
+  transform: translateY(-35px);
+  transition: transform 1s ease;
+}
+
+.envelope.open .envelope-flap {
+  z-index: 4;
+  backface-visibility: hidden;
+}
+
+.envelope.open .envelope-front {
+  z-index: 2;
+}
+
+.envelope.open .seal {
+  z-index: 5;
+  opacity: 0;
+  pointer-events: none;
+}
