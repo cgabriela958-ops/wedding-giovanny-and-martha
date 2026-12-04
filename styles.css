@@ -179,12 +179,17 @@
    AJUSTES PARA CELULARES
    ========================================= */
 @media (max-width: 768px) {
-  .rama-izq-arriba { width: 150px; left: -20px; top: -10px; }
-  .lavanda-der-arriba { width: 130px; right: -20px; top: -10px; }
-  .ramo-der-abajo { width: 140px; right: -10px; bottom: -10px; }
-  .lavanda-izq-abajo { width: 140px; left: -20px; bottom: -10px; }
+  /* Hacemos las flores de las esquinas más pequeñas para que no estorben */
+  .rama-izq-arriba { width: 110px; left: -15px; top: -10px; }
+  .lavanda-der-arriba { width: 100px; right: -10px; top: -10px; }
+  .ramo-der-abajo { width: 110px; right: -10px; bottom: -10px; }
+  
+  /* Reducimos la lavanda de abajo a la izquierda y la bajamos */
+  .lavanda-izq-abajo { width: 100px; left: -15px; bottom: -10px; }
+  
+  /* Ocultamos las flores "extra" del medio, ya que en celular tapan el texto */
   .ramo-der-arriba { display: none; } 
   .rama-extra-abajo { display: none; }
+  .rama-izq-abajo { display: none; }
 }
-
 
