@@ -124,7 +124,7 @@
   bottom: -50px;
   left: -50px;
   width: 200px;
-  transform: scaleX(-1); /* Espejo */
+  /* transform: scaleX(-1); /* Espejo */
   animation-delay: 3s;
 }
 
