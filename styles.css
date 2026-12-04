@@ -94,7 +94,7 @@
   position: absolute;
   z-index: 1;
   pointer-events: none;
-  animation: flotar 8s ease-in-out infinite;
+  animation: flotar 12s ease-in-out infinite; /* Cambiamos de 8s a 12s */
 }
 
 /* ---------- ESQUINAS SUPERIORES ---------- */
@@ -110,7 +110,6 @@
   right: -30px; /* Se pega a la derecha */
   width: 180px; 
   /* La rotamos para que caiga hacia abajo y a la izquierda */
-  transform: rotate(-20deg);
   animation-delay: 2s;
 }
 /* ---------- ESQUINAS INFERIORES ---------- */
@@ -149,20 +148,23 @@
 }
 
 /* Animación de flotar */
+/* Animación de viento suave */
 @keyframes flotar {
-  0% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-12px) rotate(2deg); }
-  100% { transform: translateY(0px) rotate(0deg); }
-}
-
-/* Rama verde extra abajo a la izquierda */
-.rama-extra-abajo {
-  bottom: -60px; /* Se sale por abajo */
-  left: -40px;   /* Se pega a la izquierda */
-  width: 160px;
-  /* La rotamos para que apunte hacia el centro de la pantalla */
-  transform: scaleY(-1) rotate(-30deg); 
-  animation-delay: 5s;
+  0% { 
+    transform: translateY(0px) rotate(0deg) scale(1); 
+  }
+  25% { 
+    transform: translateY(-5px) rotate(1.5deg) scale(1.01); 
+  }
+  50% { 
+    transform: translateY(-12px) rotate(-1deg) scale(1); 
+  }
+  75% { 
+    transform: translateY(-5px) rotate(-1.5deg) scale(0.99); 
+  }
+  100% { 
+    transform: translateY(0px) rotate(0deg) scale(1); 
+  }
 }
 /* =========================================
    AJUSTES PARA CELULARES
