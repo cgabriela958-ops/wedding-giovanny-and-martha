@@ -99,14 +99,14 @@
 
 /* ---------- ESQUINAS SUPERIORES ---------- */
 .rama-izq-arriba {
-  top: -10px;
-  left: -40px;
-  width: 220px; /* Tamaño más pequeño y controlado */
+  top: -50px; /* La subimos más para que nazca desde el borde */
+  left: -50px; /* La pegamos más a la izquierda */
+  width: 260px; /* La hacemos un poquito más grande para que se note más */
   animation-delay: 0s;
 }
 
 .lavanda-der-arriba {
-  top: -20px;
+  top: -20px; 
   right: -40px;
   width: 200px; 
   animation-delay: 2s;
