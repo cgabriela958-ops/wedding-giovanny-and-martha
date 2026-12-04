@@ -94,37 +94,37 @@
   position: absolute;
   z-index: 1;
   pointer-events: none;
-  animation: flotar 12s ease-in-out infinite; /* Cambiamos de 8s a 12s */
+  animation: flotar 12s ease-in-out infinite; /* Animación lenta y suave */
 }
 
 /* ---------- ESQUINAS SUPERIORES ---------- */
 .rama-izq-arriba {
-  top: -50px; /* La subimos más para que nazca desde el borde */
-  left: -50px; /* La pegamos más a la izquierda */
-  width: 260px; /* La hacemos un poquito más grande para que se note más */
+  top: -50px;
+  left: -50px;
+  width: 260px; 
   animation-delay: 0s;
 }
 
 .lavanda-der-arriba {
-  top: -50px;   /* Se sale por arriba */
-  right: -30px; /* Se pega a la derecha */
+  top: -50px;
+  right: -30px;
   width: 180px; 
-  /* La rotamos para que caiga hacia abajo y a la izquierda */
   animation-delay: 2s;
 }
+
 /* ---------- ESQUINAS INFERIORES ---------- */
 .ramo-der-abajo {
-  bottom: -20px;
+  bottom: -50px;
   right: -30px;
   width: 180px; 
   animation-delay: 1.5s;
 }
 
 .lavanda-izq-abajo {
-  bottom: -50px; /* La bajamos más para que se salga de la pantalla */
-  left: -50px;   /* La pegamos más a la izquierda */
+  bottom: -50px;
+  left: -50px;
   width: 200px;
-  transform: scaleX(-1); 
+  transform: scaleX(-1); /* Espejo */
   animation-delay: 3s;
 }
 
@@ -132,23 +132,21 @@
 .ramo-der-arriba {
   top: 25%;
   right: -50px;
-  width: 100px; /* Bien pequeña para que no estorbe */
-  transform: scaleX(-1) rotate(15deg);
+  width: 100px; 
   opacity: 0.8;
   animation-delay: 4s;
 }
 
-.rama-izq-abajo {
-  bottom: 25%;
-  left: -50px;
-  width: 120px; /* Bien pequeña */
-  transform: rotate(-15deg);
-  opacity: 0.8;
-  animation-delay: 2.5s;
+.rama-extra-abajo {
+  bottom: -60px;
+  left: -40px;
+  width: 160px;
+  animation-delay: 5s;
 }
 
-/* Animación de flotar */
-/* Animación de viento suave */
+/* =========================================
+   ANIMACIÓN DE VIENTO SUAVE
+   ========================================= */
 @keyframes flotar {
   0% { 
     transform: translateY(0px) rotate(0deg) scale(1); 
@@ -166,6 +164,7 @@
     transform: translateY(0px) rotate(0deg) scale(1); 
   }
 }
+
 /* =========================================
    AJUSTES PARA CELULARES
    ========================================= */
@@ -175,7 +174,7 @@
   .ramo-der-abajo { width: 140px; right: -10px; bottom: -10px; }
   .lavanda-izq-abajo { width: 140px; left: -20px; bottom: -10px; }
   .ramo-der-arriba { display: none; } 
-  .rama-izq-abajo { display: none; }
+  .rama-extra-abajo { display: none; }
 }
 
 
