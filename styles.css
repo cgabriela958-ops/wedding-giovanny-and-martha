@@ -193,3 +193,54 @@
   .rama-izq-abajo { display: none; }
 }
 
+/* =========================================
+   ADORNOS DE LAS SECCIONES INTERNAS
+   ========================================= */
+
+/* Hacemos que las secciones sean el "hogar" del colibrí */
+.countdown-section {
+  position: relative; /* Clave para que el colibrí no se escape de esta sección */
+  overflow: hidden; /* Para que si el colibrí se mueve, no dañe el diseño */
+}
+
+/* Estilos del colibrí */
+.adorno-colibri {
+  position: absolute;
+  width: 140px; /* Tamaño del colibrí */
+  top: 10px; /* Distancia desde arriba */
+  right: 5%; /* Distancia desde la derecha (en porcentaje para que se adapte) */
+  z-index: 1;
+  pointer-events: none; /* No estorba los clics */
+  
+  /* Animación especial para el colibrí (más rápida y con balanceo) */
+  animation: volar-colibri 6s ease-in-out infinite;
+}
+
+/* Animación de vuelo suspendido */
+@keyframes volar-colibri {
+  0% { 
+    transform: translateY(0px) rotate(0deg); 
+  }
+  25% { 
+    transform: translateY(-8px) rotate(3deg); 
+  }
+  50% { 
+    transform: translateY(-15px) rotate(-2deg); 
+  }
+  75% { 
+    transform: translateY(-8px) rotate(3deg); 
+  }
+  100% { 
+    transform: translateY(0px) rotate(0deg); 
+  }
+}
+
+/* Ajuste para que en celular no se vea gigante ni tape el texto */
+@media (max-width: 768px) {
+  .adorno-colibri {
+    width: 90px; /* Más pequeño en celular */
+    top: -5px;
+    right: 10px;
+    opacity: 0.8; /* Un poquito transparente para que no compita con los números */
+  }
+}
