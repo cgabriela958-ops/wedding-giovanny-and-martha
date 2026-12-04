@@ -86,3 +86,52 @@
   opacity: 0;
   pointer-events: none;
 }
+
+/* =========================================
+   DECORACIONES FLORALES (NUEVO)
+   ========================================= */
+.decoracion {
+  position: absolute; /* ESTO ES LO QUE FALTABA: hace que no empujen el texto hacia abajo */
+  z-index: 1;
+  pointer-events: none; /* Para que no bloqueen los clics */
+  animation: flotar 8s ease-in-out infinite;
+}
+
+/* 1. Rama verde (Arriba a la izquierda) */
+.rama-verde {
+  top: -30px;
+  left: -40px;
+  width: 320px; 
+}
+
+/* 2. Ramo azul (Abajo a la derecha) */
+.ramo-azul {
+  bottom: -20px;
+  right: -20px;
+  width: 180px; 
+  animation-delay: 2s; 
+}
+
+/* 3. Lavanda (Arriba a la derecha) */
+.lavanda {
+  top: -20px;
+  right: -40px;
+  width: 250px;
+  animation-delay: 4s;
+}
+
+/* Animación para que floten suavemente */
+@keyframes flotar {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .rama-verde { width: 180px; left: -30px; top: -10px; }
+  .ramo-azul { width: 120px; right: -10px; bottom: -10px; }
+  .lavanda { width: 150px; right: -20px; top: -10px; }
+}
