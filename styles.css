@@ -88,39 +88,66 @@
 }
 
 /* =========================================
-   DECORACIONES FLORALES (NUEVO)
+   DECORACIONES FLORALES EN LAS 4 ESQUINAS
    ========================================= */
 .decoracion {
-  position: absolute; /* ESTO ES LO QUE FALTABA: hace que no empujen el texto hacia abajo */
+  position: absolute;
   z-index: 1;
-  pointer-events: none; /* Para que no bloqueen los clics */
+  pointer-events: none;
   animation: flotar 8s ease-in-out infinite;
 }
 
-/* 1. Rama verde (Arriba a la izquierda) */
-.rama-verde {
-  top: -30px;
+/* ---------- ESQUINAS SUPERIORES ---------- */
+.rama-izq-arriba {
+  top: -10px;
   left: -40px;
-  width: 320px; 
+  width: 220px; /* Tamaño más pequeño y controlado */
+  animation-delay: 0s;
 }
 
-/* 2. Ramo azul (Abajo a la derecha) */
-.ramo-azul {
-  bottom: -20px;
-  right: -20px;
-  width: 180px; 
-  animation-delay: 2s; 
-}
-
-/* 3. Lavanda (Arriba a la derecha) */
-.lavanda {
+.lavanda-der-arriba {
   top: -20px;
   right: -40px;
-  width: 250px;
+  width: 200px; 
+  animation-delay: 2s;
+}
+
+/* ---------- ESQUINAS INFERIORES ---------- */
+.ramo-der-abajo {
+  bottom: -20px;
+  right: -30px;
+  width: 180px; 
+  animation-delay: 1.5s;
+}
+
+.lavanda-izq-abajo {
+  bottom: -20px;
+  left: -40px;
+  width: 180px;
+  transform: scaleX(-1); /* Efecto espejo */
+  animation-delay: 3s;
+}
+
+/* ---------- ADORNOS EXTRA (Medio) ---------- */
+.ramo-der-arriba {
+  top: 25%;
+  right: -50px;
+  width: 100px; /* Bien pequeña para que no estorbe */
+  transform: scaleX(-1) rotate(15deg);
+  opacity: 0.8;
   animation-delay: 4s;
 }
 
-/* Animación para que floten suavemente */
+.rama-izq-abajo {
+  bottom: 25%;
+  left: -50px;
+  width: 120px; /* Bien pequeña */
+  transform: rotate(-15deg);
+  opacity: 0.8;
+  animation-delay: 2.5s;
+}
+
+/* Animación de flotar */
 @keyframes flotar {
   0% { transform: translateY(0px) rotate(0deg); }
   50% { transform: translateY(-12px) rotate(2deg); }
@@ -131,7 +158,12 @@
    AJUSTES PARA CELULARES
    ========================================= */
 @media (max-width: 768px) {
-  .rama-verde { width: 180px; left: -30px; top: -10px; }
-  .ramo-azul { width: 120px; right: -10px; bottom: -10px; }
-  .lavanda { width: 150px; right: -20px; top: -10px; }
+  .rama-izq-arriba { width: 150px; left: -20px; top: -10px; }
+  .lavanda-der-arriba { width: 130px; right: -20px; top: -10px; }
+  .ramo-der-abajo { width: 140px; right: -10px; bottom: -10px; }
+  .lavanda-izq-abajo { width: 140px; left: -20px; bottom: -10px; }
+  .ramo-der-arriba { display: none; } 
+  .rama-izq-abajo { display: none; }
 }
+
+
