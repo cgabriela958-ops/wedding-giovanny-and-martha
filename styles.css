@@ -527,3 +527,39 @@
   .mariposa-detalles { width: 40px; right: 10px; top: 10px; }
   .mariposa-footer { width: 25px; right: 15px; top: 5px; }
 }
+
+/* =========================================
+   NUEVAS MARIPOSAS (LILAS) - INTRO Y FOOTER
+   ========================================= */
+
+/* 1. Mariposa lila en la Introducción (Arriba a la derecha) */
+.mariposa-intro-der {
+  position: absolute;
+  top: 20px;
+  right: 10%;
+  width: 45px; /* Tamaño pequeñito */
+  z-index: 1;
+  pointer-events: none;
+  animation: aletear-mariposa 3s ease-in-out infinite; /* Usa la animación de aleteo */
+  /* La volteamos un poquito para que parezca que vuela hacia la izquierda */
+  transform: scaleX(-1); 
+}
+
+/* 2. Mariposa lila en el Footer (Abajo a la izquierda) */
+.mariposa-footer-izq {
+  position: absolute;
+  bottom: 20px;
+  left: 10%;
+  width: 35px; /* Un poquito más pequeña */
+  opacity: 0.8; /* Un toque transparente para que se integre */
+  z-index: 1;
+  pointer-events: none;
+  animation: aletear-mariposa 2.5s ease-in-out infinite;
+  animation-delay: 0.5s; /* Se mueve a destiempo de las otras */
+}
+
+/* Ajuste para pantallas de celular */
+@media (max-width: 768px) {
+  .mariposa-intro-der { width: 30px; right: 5%; top: 10px; }
+  .mariposa-footer-izq { width: 25px; left: 5%; bottom: 10px; }
+}
