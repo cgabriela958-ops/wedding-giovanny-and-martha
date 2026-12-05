@@ -444,54 +444,29 @@
   animation-delay: 4s;
 }
 
-/* =========================================
-   MARIPOSA ANIMADA (Dos alas)
-   ========================================= */
-.mariposa-animada {
+/* 4. Confirmación - Mariposa aleteando */
+.adorno-confirmacion {
   position: absolute;
-  top: 10px;
+  top: 20px;
   right: 20px;
-  width: 60px; /* Ancho total de la mariposa */
-  height: 60px; /* Alto total */
-  z-index: 1;
+  width: 60px; 
+  z-index: 2; /* Z-index 2 para que quede por encima del fondo */
   pointer-events: none;
+  
+  /* Aleteo simple: se encoge y se estira */
+  animation: aleteo-simple 1.5s ease-in-out infinite;
 }
 
-.ala {
-  position: absolute;
-  width: 30px; /* Cada ala mide la mitad del contenedor */
-  top: 0;
-  animation: aletear-ala 1s ease-in-out infinite;
+@keyframes aleteo-simple {
+  0%, 100% { transform: scaleX(1) rotate(0deg); }
+  50% { transform: scaleX(0.4) rotate(10deg); } 
 }
 
-/* El ala izquierda se ancla a la izquierda */
-.ala.izquierda {
-  left: 0;
-  transform-origin: right center; 
-}
-
-/* El ala derecha se ancla a la derecha y se voltea */
-.ala.derecha {
-  right: 0;
-  transform-origin: left center;
-  transform: scaleX(-1); 
-}
-
-/* Animación de aleteo */
-@keyframes aletear-ala {
-  0%, 100% { transform: rotateY(0deg) scaleX(1); }
-  50% { transform: rotateY(60deg) scaleX(0.8); }
-}
-
-/* Para que en el celular sea más pequeña */
+/* Ajuste para el celular */
 @media (max-width: 768px) {
-  .mariposa-animada {
+  .adorno-confirmacion {
     width: 40px;
-    height: 40px;
-    top: 5px;
+    top: 10px;
     right: 10px;
-  }
-  .ala {
-    width: 20px;
   }
 }
