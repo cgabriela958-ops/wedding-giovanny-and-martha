@@ -260,10 +260,10 @@
    ========================================= */
 .adorno-colibri-2 {
   position: absolute;
-  width: 80px; /* Tamaño pequeño */
-  bottom: 10px; /* Pegado a la parte inferior */
-  right: 10%; 
-  z-index: 1;
+  width: 80px; 
+  bottom: 40px; /* Lo subimos un poco para que no se esconda en el borde */
+  right: 20px; /* Lo pegamos más a la derecha de la pantalla */
+  z-index: 2; /* Lo ponemos por encima del fondo gris */
   pointer-events: none;
   animation: vuelo-horizontal-2 9s linear infinite;
   animation-delay: 1s; 
