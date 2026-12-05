@@ -657,3 +657,54 @@
   .mariposa-conf-izq-abajo { width: 30px; bottom: 40px; left: 10%; }
   .mariposa-conf-der-abajo { width: 25px; bottom: 20px; right: 5%; }
 }
+
+
+/* =========================================
+   CLONES DE MARIPOSAS EN DETALLES
+   ========================================= */
+
+/* Hacemos que todas compartan la animación de aleteo */
+.mariposa-det-izq-arriba,
+.mariposa-det-izq-abajo,
+.mariposa-det-der-abajo {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  animation: aletear-mariposa 2.5s ease-in-out infinite;
+}
+
+/* 1. Arriba a la izquierda (Grande) */
+.mariposa-det-izq-arriba {
+  top: 30px;
+  left: 5%;
+  width: 65px; 
+  transform: scaleX(-1); /* Volteada hacia el centro */
+}
+
+/* 2. Abajo a la izquierda (Mediana) */
+.mariposa-det-izq-abajo {
+  bottom: 30px;
+  left: 15%;
+  width: 45px;
+  opacity: 0.8; 
+  animation-delay: 1.2s; 
+}
+
+/* 3. Abajo a la derecha (Pequeñita) */
+.mariposa-det-der-abajo {
+  bottom: 20px;
+  right: 15%;
+  width: 40px;
+  opacity: 0.7;
+  transform: scaleX(-1); 
+  animation-delay: 0.7s;
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .mariposa-det-izq-arriba { width: 45px; top: 15px; left: 2%; }
+  .mariposa-det-izq-abajo { width: 35px; bottom: 15px; left: 10%; }
+  .mariposa-det-der-abajo { width: 30px; bottom: 10px; right: 10%; }
+}
