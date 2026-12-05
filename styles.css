@@ -312,3 +312,47 @@
   95% { transform: translateX(0px) scaleX(-1); }
   100% { transform: translateX(0px) scaleX(1); }
 }
+
+
+/* =========================================
+   FLORES EN LA SECCIÓN DE CUENTA REGRESIVA
+   ========================================= */
+.flor-cuenta-izq,
+.flor-cuenta-der {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.9; /* Un poquito transparentes */
+  animation: flotar 10s ease-in-out infinite; /* Efecto de viento */
+}
+
+/* Ramo colorido abajo a la izquierda */
+.flor-cuenta-izq {
+  bottom: -30px; /* Se sale un poquito por abajo */
+  left: -30px;   /* Se sale un poquito por la izquierda */
+  width: 180px; 
+}
+
+/* Lavanda arriba a la derecha */
+.flor-cuenta-der {
+  top: -20px;
+  right: -20px;
+  width: 160px;
+  animation-delay: 3s; /* Se mueve a destiempo */
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .flor-cuenta-izq {
+    width: 110px; 
+    left: -15px;
+    bottom: -15px;
+  }
+  .flor-cuenta-der {
+    width: 100px;
+    right: -10px;
+    top: -10px;
+  }
+}
