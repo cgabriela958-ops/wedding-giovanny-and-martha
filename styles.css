@@ -404,16 +404,15 @@
    ========================================= */
 .adorno-galeria,
 .adorno-vestuario,
-.adorno-regalos,
-.adorno-confirmacion {
+.adorno-regalos {
   position: absolute;
   z-index: 1;
   pointer-events: none;
-  animation: flotar 10s ease-in-out infinite; /* Usa la animación que ya tienes */
+  animation: flotar 10s ease-in-out infinite; 
 }
 
-/* Necesitamos que las secciones sean 'relative' para que las flores no se escapen */
-.gallery, .dress, .gifts, .rsvp-section {
+/* Hacemos que las secciones "atrapen" a las flores en sus bordes */
+.gallery, .dress, .gifts {
   position: relative;
   overflow: hidden; 
 }
@@ -428,8 +427,8 @@
 
 /* 2. Vestuario - Abajo a la izquierda */
 .adorno-vestuario {
-  bottom: -20px;
-  left: -30px;
+  bottom: -30px; /* Pegado al borde inferior */
+  left: -30px;   /* Pegado al borde izquierdo */
   width: 200px;
   opacity: 0.8;
   animation-delay: 2s;
@@ -438,7 +437,7 @@
 /* 3. Regalos - Arriba a la izquierda */
 .adorno-regalos {
   top: -20px;
-  left: -20px;
+  left: -30px;   /* Pegado al borde izquierdo */
   width: 150px;
   opacity: 0.8;
   animation-delay: 4s;
