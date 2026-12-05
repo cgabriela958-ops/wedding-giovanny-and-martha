@@ -445,45 +445,29 @@
 }
 
 /* 4. Confirmación - Arriba a la derecha (pequeñita) */
-.mariposa-animada {
+/* 4. Confirmación - Mariposa completa con aleteo */
+.adorno-confirmacion {
   position: absolute;
   top: 10px;
   right: 20px;
-  width: 80px;
-  height: 80px;
+  width: 60px; /* Tamaño de la mariposa */
   z-index: 1;
   pointer-events: none;
+  
+  /* Animación de aleteo (simula que se aleja y se acerca) */
+  animation: aletear-completa 2s ease-in-out infinite;
 }
 
-.ala {
-  position: absolute;
-  width: 50px;
-  top: 0;
-  animation: aletear-ala 1s ease-in-out infinite;
+@keyframes aletear-completa {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.2); } /* Se encoge a lo ancho para simular el aleteo */
 }
 
-.ala.izquierda {
-  left: 0;
-  transform-origin: right center; /* Gira desde el centro */
-}
-
-.ala.derecha {
-  right: 0;
-  transform-origin: left center;
-  transform: scaleX(-1); /* Voltea el ala */
-}
-
-@keyframes aletear-ala {
-  0%, 100% { transform: rotateY(0deg) scaleX(1); }
-  50% { transform: rotateY(60deg) scaleX(0.8); }
-}
-
-/* =========================================
-   AJUSTES PARA CELULARES
-   ========================================= */
+/* Ajuste para el celular */
 @media (max-width: 768px) {
-  .adorno-galeria { width: 100px; top: -10px; right: -15px; }
-  .adorno-vestuario { width: 120px; bottom: -10px; left: -15px; }
-  .adorno-regalos { width: 90px; top: -10px; left: -10px; }
-  .adorno-confirmacion { width: 40px; top: 0px; right: 10px; }
+  .adorno-confirmacion {
+    width: 40px;
+    top: 0px;
+    right: 10px;
+  }
 }
