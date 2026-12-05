@@ -398,3 +398,67 @@
     top: 50%;
   }
 }
+
+/* =========================================
+   ADORNOS PARA LAS SECCIONES INTERNAS
+   ========================================= */
+.adorno-galeria,
+.adorno-vestuario,
+.adorno-regalos,
+.adorno-confirmacion {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  animation: flotar 10s ease-in-out infinite; /* Usa la animación que ya tienes */
+}
+
+/* Necesitamos que las secciones sean 'relative' para que las flores no se escapen */
+.gallery, .dress, .gifts, .rsvp-section {
+  position: relative;
+  overflow: hidden; 
+}
+
+/* 1. Galería - Arriba a la derecha */
+.adorno-galeria {
+  top: -20px;
+  right: -30px;
+  width: 180px;
+  opacity: 0.8;
+}
+
+/* 2. Vestuario - Abajo a la izquierda */
+.adorno-vestuario {
+  bottom: -20px;
+  left: -30px;
+  width: 200px;
+  opacity: 0.8;
+  animation-delay: 2s;
+}
+
+/* 3. Regalos - Arriba a la izquierda */
+.adorno-regalos {
+  top: -20px;
+  left: -20px;
+  width: 150px;
+  opacity: 0.8;
+  animation-delay: 4s;
+}
+
+/* 4. Confirmación - Arriba a la derecha (pequeñita) */
+.adorno-confirmacion {
+  top: 10px;
+  right: 20px;
+  width: 60px;
+  opacity: 0.9;
+  animation-delay: 1s;
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .adorno-galeria { width: 100px; top: -10px; right: -15px; }
+  .adorno-vestuario { width: 120px; bottom: -10px; left: -15px; }
+  .adorno-regalos { width: 90px; top: -10px; left: -10px; }
+  .adorno-confirmacion { width: 40px; top: 0px; right: 10px; }
+}
