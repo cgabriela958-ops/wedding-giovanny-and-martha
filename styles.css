@@ -216,22 +216,22 @@
   animation: vuelo-horizontal 12s linear infinite;
 }
 
-/* Animación de vuelo de lado a lado */
+/* Animación de vuelo de lado a lado (corregida) */
 @keyframes vuelo-horizontal {
   0% { 
-    transform: translateX(0px) scaleX(1); /* Empieza en su lugar */
+    transform: translateX(0px) scaleX(-1); /* Empieza mirando a la izquierda */
   }
   45% { 
-    transform: translateX(-400px) scaleX(1); /* Vuela hacia la izquierda */
+    transform: translateX(-400px) scaleX(-1); /* Vuela hacia la izquierda de frente */
   }
   50% { 
-    transform: translateX(-400px) scaleX(-1); /* Llega al borde izquierdo y GIRA (se voltea) */
+    transform: translateX(-400px) scaleX(1); /* Llega a la izquierda y GIRA mirando a la derecha */
   }
   95% { 
-    transform: translateX(0px) scaleX(-1); /* Vuela de vuelta a la derecha */
+    transform: translateX(0px) scaleX(1); /* Vuela de vuelta a la derecha de frente */
   }
   100% { 
-    transform: translateX(0px) scaleX(1); /* Llega a su lugar y vuelve a girar para reiniciar */
+    transform: translateX(0px) scaleX(-1); /* Llega a su lugar y vuelve a girar para reiniciar */
   }
 }
 /* Ajuste para que en celular no se vea gigante ni tape el texto */
@@ -247,9 +247,9 @@
 }
 
 @keyframes vuelo-horizontal-movil {
-  0% { transform: translateX(0px) scaleX(1); }
-  45% { transform: translateX(-150px) scaleX(1); } /* Solo vuela 150px */
-  50% { transform: translateX(-150px) scaleX(-1); }
-  95% { transform: translateX(0px) scaleX(-1); }
-  100% { transform: translateX(0px) scaleX(1); }
+  0% { transform: translateX(0px) scaleX(-1); }
+  45% { transform: translateX(-150px) scaleX(-1); }
+  50% { transform: translateX(-150px) scaleX(1); }
+  95% { transform: translateX(0px) scaleX(1); }
+  100% { transform: translateX(0px) scaleX(-1); }
 }
