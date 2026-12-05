@@ -606,3 +606,54 @@
   .ramo-intro-izq { width: 110px; left: -15px; bottom: -15px; }
   .ramo-footer-der { width: 120px; right: -15px; bottom: -15px; }
 }
+
+/* =========================================
+   CLONES DE MARIPOSAS EN CONFIRMACIÓN
+   ========================================= */
+
+/* Hacemos que todas compartan la animación de aleteo */
+.mariposa-conf-izq-arriba,
+.mariposa-conf-izq-abajo,
+.mariposa-conf-der-abajo {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  animation: aletear-mariposa 2.5s ease-in-out infinite;
+}
+
+/* 1. Arriba a la izquierda (Grande) */
+.mariposa-conf-izq-arriba {
+  top: 40px;
+  left: 10%;
+  width: 60px; 
+  /* Truco: La volteamos para que mire hacia el centro */
+  transform: scaleX(-1); 
+}
+
+/* 2. Abajo a la izquierda (Mediana, más lejos) */
+.mariposa-conf-izq-abajo {
+  bottom: 80px;
+  left: 20%;
+  width: 45px;
+  opacity: 0.8; /* Un poquito transparente para dar profundidad */
+  animation-delay: 1s; /* Aletea a destiempo */
+}
+
+/* 3. Abajo a la derecha (Pequeñita, más lejos) */
+.mariposa-conf-der-abajo {
+  bottom: 40px;
+  right: 15%;
+  width: 35px;
+  opacity: 0.7;
+  transform: scaleX(-1); 
+  animation-delay: 0.5s;
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .mariposa-conf-izq-arriba { width: 40px; top: 20px; left: 5%; }
+  .mariposa-conf-izq-abajo { width: 30px; bottom: 40px; left: 10%; }
+  .mariposa-conf-der-abajo { width: 25px; bottom: 20px; right: 5%; }
+}
