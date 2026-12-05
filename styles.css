@@ -242,7 +242,7 @@
     right: 5%;
     opacity: 0.8;
     /* En celular hacemos que vuele menos distancia para que no tape el texto */
-    animation: vuelo-horizontal-movil 6s linear infinite;
+    animation: vuelo-horizontal-movil 4s linear infinite;
   }
 }
 
