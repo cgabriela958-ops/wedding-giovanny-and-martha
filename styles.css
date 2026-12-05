@@ -563,3 +563,46 @@
   .mariposa-intro-der { width: 30px; right: 5%; top: 10px; }
   .mariposa-footer-izq { width: 25px; left: 5%; bottom: 10px; }
 }
+
+/* =========================================
+   RAMOS EXTRA EN INTRO Y FOOTER
+   ========================================= */
+
+/* Hacemos que las secciones sean el "hogar" de los ramos */
+.intro, .footer {
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. Ramo en Introducción (Abajo a la izquierda) */
+.ramo-intro-izq {
+  position: absolute;
+  bottom: -20px;
+  left: -30px;
+  width: 180px;
+  opacity: 0.8;
+  z-index: 1;
+  pointer-events: none;
+  animation: flotar 12s ease-in-out infinite;
+}
+
+/* 2. Ramo en el Footer (Abajo a la derecha) */
+.ramo-footer-der {
+  position: absolute;
+  bottom: -20px;
+  right: -30px;
+  width: 200px;
+  opacity: 0.8;
+  z-index: 1;
+  pointer-events: none;
+  animation: flotar 10s ease-in-out infinite;
+  animation-delay: 1.5s; /* Se mueve a destiempo */
+}
+
+/* =========================================
+   AJUSTES PARA CELULARES
+   ========================================= */
+@media (max-width: 768px) {
+  .ramo-intro-izq { width: 110px; left: -15px; bottom: -15px; }
+  .ramo-footer-der { width: 120px; right: -15px; bottom: -15px; }
+}
