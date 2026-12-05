@@ -447,26 +447,26 @@
 /* 4. Confirmación - Mariposa aleteando */
 .adorno-confirmacion {
   position: absolute;
-  top: 20px;
-  right: 20px;
-  width: 60px; 
-  z-index: 2; /* Z-index 2 para que quede por encima del fondo */
+  top: 30px;      /* Un poquito más abajo */
+  right: 15%;     /* Más hacia el centro para que no se corte */
+  width: 70px;    /* Un poquito más grande */
+  z-index: 2; 
   pointer-events: none;
   
-  /* Aleteo simple: se encoge y se estira */
-  animation: aleteo-simple 1.5s ease-in-out infinite;
+  /* Animación de aleteo real */
+  animation: aletear-mariposa 2s ease-in-out infinite;
 }
 
-@keyframes aleteo-simple {
-  0%, 100% { transform: scaleX(1) rotate(0deg); }
-  50% { transform: scaleX(0.4) rotate(10deg); } 
+@keyframes aletear-mariposa {
+  0%, 100% { transform: scaleX(1) translateY(0); }
+  50% { transform: scaleX(0.3) translateY(-5px); } /* Se encoge a lo ancho y sube un poquito */
 }
 
-/* Ajuste para el celular */
+/* Para celular */
 @media (max-width: 768px) {
   .adorno-confirmacion {
-    width: 40px;
-    top: 10px;
+    width: 50px;
+    top: 15px;
     right: 10px;
   }
 }
