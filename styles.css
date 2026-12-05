@@ -356,3 +356,45 @@
     top: -10px;
   }
 }
+
+/* =========================================
+   FLORES EXTRA (Bordes medios de la cuenta regresiva)
+   ========================================= */
+.flor-cuenta-medio-izq,
+.flor-cuenta-medio-der {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.8; /* Un poquito más transparentes para que no compitan con las de las esquinas */
+  animation: flotar 12s ease-in-out infinite;
+}
+
+/* Ramas lilas a la mitad del borde izquierdo */
+.flor-cuenta-medio-izq {
+  top: 30%; /* A media altura */
+  left: -40px; /* Pegada al borde izquierdo */
+  width: 130px;
+  transform: rotate(15deg); /* Un pequeño giro para que se vea natural */
+}
+
+/* Rosa lila a la mitad del borde derecho */
+.flor-cuenta-medio-der {
+  top: 40%;
+  right: -20px;
+  width: 90px;
+  animation-delay: 2s;
+}
+
+/* Ajustes para celulares (las ocultamos o hacemos muy pequeñas) */
+@media (max-width: 768px) {
+  .flor-cuenta-medio-izq {
+    width: 70px;
+    left: -20px;
+    top: 20%;
+  }
+  .flor-cuenta-medio-der {
+    width: 50px;
+    right: -10px;
+    top: 50%;
+  }
+}
