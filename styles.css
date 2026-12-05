@@ -286,9 +286,29 @@
     transform: translateX(0px) scaleX(1); /* Gira de nuevo para reiniciar */
   }
 }
-/* En celular, el segundo colibrí se oculta o se achica para no saturar */
 @media (max-width: 768px) {
-  .adorno-colibri-2 {
-    display: none; /* Ocultamos el segundo en celular para que no se vea amontonado */
+  /* Colibrí 1 en celular */
+  .adorno-colibri {
+    width: 60px; /* Más pequeño */
+    top: 10px;
+    right: 5%;
   }
+
+  /* Colibrí 2 en celular (Ahora sí se verá) */
+  .adorno-colibri-2 {
+    width: 50px; /* Un poco más pequeño que el primero */
+    bottom: 10px;
+    left: 5%;
+    /* Mantiene su animación, pero viaja menos distancia para no salirse */
+    animation: vuelo-horizontal-2-movil 6s linear infinite;
+  }
+}
+
+/* Animación especial para el colibrí 2 en celular */
+@keyframes vuelo-horizontal-2-movil {
+  0% { transform: translateX(0px) scaleX(1); }
+  45% { transform: translateX(100px) scaleX(1); } /* Solo vuela 100px */
+  50% { transform: translateX(100px) scaleX(-1); }
+  95% { transform: translateX(0px) scaleX(-1); }
+  100% { transform: translateX(0px) scaleX(1); }
 }
