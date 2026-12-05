@@ -256,25 +256,35 @@
 }
 
 /* =========================================
-   SEGUNDO COLIBRÍ (Abajo a la derecha)
+   SEGUNDO COLIBRÍ (Esquina inferior izquierda)
    ========================================= */
 .adorno-colibri-2 {
   position: absolute;
-  width: 80px; 
-  bottom: 40px; /* Lo subimos un poco para que no se esconda en el borde */
-  right: 10px; /* Lo pegamos más a la derecha de la pantalla */
-  z-index: 2; /* Lo ponemos por encima del fondo gris */
+  width: 70px; /* Un poquito más pequeño */
+  bottom: 20px; /* Pegado abajo */
+  left: 5%; /* ¡Aquí está el cambio! Lo anclamos a la IZQUIERDA */
+  z-index: 2;
   pointer-events: none;
-  animation: vuelo-horizontal-2 9s linear infinite;
-  animation-delay: 1s; 
+  animation: vuelo-horizontal-2 8s linear infinite; /* 8 segundos */
 }
 
+/* Animación para el colibrí 2 (vuela hacia la derecha y gira) */
 @keyframes vuelo-horizontal-2 {
-  0% { transform: translateX(0px) scaleX(1); }
-  45% { transform: translateX(-250px) scaleX(1); }
-  50% { transform: translateX(-250px) scaleX(-1); }
-  95% { transform: translateX(0px) scaleX(-1); }
-  100% { transform: translateX(0px) scaleX(1); }
+  0% { 
+    transform: translateX(0px) scaleX(1); /* Empieza mirando a la derecha */
+  }
+  45% { 
+    transform: translateX(150px) scaleX(1); /* Vuela 150px hacia la derecha */
+  }
+  50% { 
+    transform: translateX(150px) scaleX(-1); /* Gira mirando a la izquierda */
+  }
+  95% { 
+    transform: translateX(0px) scaleX(-1); /* Regresa a la izquierda */
+  }
+  100% { 
+    transform: translateX(0px) scaleX(1); /* Gira de nuevo para reiniciar */
+  }
 }
 /* En celular, el segundo colibrí se oculta o se achica para no saturar */
 @media (max-width: 768px) {
