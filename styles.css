@@ -203,35 +203,37 @@
   overflow: hidden; /* Para que si el colibrí se mueve, no dañe el diseño */
 }
 
+/* Estilos del colibrí */
 .adorno-colibri {
   position: absolute;
   width: 120px; 
   top: 20px; 
-  right: 10%; /* Lo traemos más hacia el centro */
+  right: 10%;
   z-index: 1;
   pointer-events: none; 
-  animation: volar-colibri 6s ease-in-out infinite;
+  
+  /* Aquí aplicamos la nueva animación de vuelo horizontal */
+  animation: vuelo-horizontal 12s linear infinite;
 }
 
-/* Animación de vuelo suspendido */
-@keyframes volar-colibri {
+/* Animación de vuelo de lado a lado */
+@keyframes vuelo-horizontal {
   0% { 
-    transform: translateY(0px) rotate(0deg); 
+    transform: translateX(0px) scaleX(1); /* Empieza en su lugar */
   }
-  25% { 
-    transform: translateY(-8px) rotate(3deg); 
+  45% { 
+    transform: translateX(-400px) scaleX(1); /* Vuela hacia la izquierda */
   }
   50% { 
-    transform: translateY(-15px) rotate(-2deg); 
+    transform: translateX(-400px) scaleX(-1); /* Llega al borde izquierdo y GIRA (se voltea) */
   }
-  75% { 
-    transform: translateY(-8px) rotate(3deg); 
+  95% { 
+    transform: translateX(0px) scaleX(-1); /* Vuela de vuelta a la derecha */
   }
   100% { 
-    transform: translateY(0px) rotate(0deg); 
+    transform: translateX(0px) scaleX(1); /* Llega a su lugar y vuelve a girar para reiniciar */
   }
 }
-
 /* Ajuste para que en celular no se vea gigante ni tape el texto */
 @media (max-width: 768px) {
   .adorno-colibri {
