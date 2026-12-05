@@ -260,36 +260,22 @@
    ========================================= */
 .adorno-colibri-2 {
   position: absolute;
-  width: 80px; /* Más pequeño que el primero para dar sensación de profundidad */
-  bottom: 20px; /* Ubicado abajo */
-  right: 15%; /* Un poquito más hacia el centro */
+  width: 80px; /* Tamaño pequeño */
+  bottom: 10px; /* Pegado a la parte inferior */
+  right: 10%; 
   z-index: 1;
   pointer-events: none;
-  
-  /* Animación un poco más lenta y con un ligero retraso para que no vayan sincronizados */
   animation: vuelo-horizontal-2 9s linear infinite;
   animation-delay: 1s; 
 }
 
-/* Animación de ida y vuelta para el colibrí 2 (empieza mirando a la derecha) */
 @keyframes vuelo-horizontal-2 {
-  0% { 
-    transform: translateX(0px) scaleX(1); 
-  }
-  45% { 
-    transform: translateX(-250px) scaleX(1); /* Vuela 250px hacia la izquierda */
-  }
-  50% { 
-    transform: translateX(-250px) scaleX(-1); /* Gira */
-  }
-  95% { 
-    transform: translateX(0px) scaleX(-1); 
-  }
-  100% { 
-    transform: translateX(0px) scaleX(1); 
-  }
+  0% { transform: translateX(0px) scaleX(1); }
+  45% { transform: translateX(-250px) scaleX(1); }
+  50% { transform: translateX(-250px) scaleX(-1); }
+  95% { transform: translateX(0px) scaleX(-1); }
+  100% { transform: translateX(0px) scaleX(1); }
 }
-
 /* En celular, el segundo colibrí se oculta o se achica para no saturar */
 @media (max-width: 768px) {
   .adorno-colibri-2 {
