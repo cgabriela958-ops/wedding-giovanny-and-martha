@@ -427,20 +427,29 @@
 
 /* 2. Vestuario - Abajo a la izquierda */
 .adorno-vestuario {
-  bottom: -30px; /* Pegado al borde inferior */
-  left: -30px;   /* Pegado al borde izquierdo */
+  position: absolute;
+  bottom: 0; /* Pegado al borde inferior de la sección */
+  left: 0;   /* Pegado al borde izquierdo */
   width: 200px;
   opacity: 0.8;
+  z-index: 1;
+  animation: flotar 10s ease-in-out infinite;
   animation-delay: 2s;
+  /* Truco para que se salga un poquito de la pantalla */
+  transform: translate(-20%, 10%);
 }
 
 /* 3. Regalos - Arriba a la izquierda */
 .adorno-regalos {
-  top: -20px;
-  left: -30px;   /* Pegado al borde izquierdo */
+  position: absolute;
+  top: 0;    /* Pegado al borde superior */
+  left: 0;   /* Pegado al borde izquierdo */
   width: 150px;
   opacity: 0.8;
+  z-index: 1;
+  animation: flotar 10s ease-in-out infinite;
   animation-delay: 4s;
+  transform: translate(-20%, -10%);
 }
 @media (max-width: 768px) {
   .adorno-galeria { width: 100px; top: -10px; right: -15px; }
