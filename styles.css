@@ -237,9 +237,19 @@
 /* Ajuste para que en celular no se vea gigante ni tape el texto */
 @media (max-width: 768px) {
   .adorno-colibri {
-    width: 90px; /* Más pequeño en celular */
-    top: -5px;
-    right: 10px;
-    opacity: 0.8; /* Un poquito transparente para que no compita con los números */
+    width: 80px; 
+    top: 10px;
+    right: 5%;
+    opacity: 0.8;
+    /* En celular hacemos que vuele menos distancia para que no tape el texto */
+    animation: vuelo-horizontal-movil 10s linear infinite;
   }
+}
+
+@keyframes vuelo-horizontal-movil {
+  0% { transform: translateX(0px) scaleX(1); }
+  45% { transform: translateX(-150px) scaleX(1); } /* Solo vuela 150px */
+  50% { transform: translateX(-150px) scaleX(-1); }
+  95% { transform: translateX(0px) scaleX(-1); }
+  100% { transform: translateX(0px) scaleX(1); }
 }
