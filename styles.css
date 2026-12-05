@@ -213,7 +213,7 @@
   pointer-events: none; 
   
   /* Aquí aplicamos la nueva animación de vuelo horizontal */
-  animation: vuelo-horizontal 12s linear infinite;
+  animation: vuelo-horizontal 7s linear infinite;
 }
 
 /* Animación de vuelo de lado a lado (corregida) */
@@ -242,7 +242,7 @@
     right: 5%;
     opacity: 0.8;
     /* En celular hacemos que vuele menos distancia para que no tape el texto */
-    animation: vuelo-horizontal-movil 10s linear infinite;
+    animation: vuelo-horizontal-movil 6s linear infinite;
   }
 }
 
