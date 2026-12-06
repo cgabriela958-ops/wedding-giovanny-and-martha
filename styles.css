@@ -750,3 +750,34 @@
     max-width: 280px;
   }
 }
+
+/* =========================================
+   BOTÓN DE UBICACIÓN (GOOGLE MAPS)
+   ========================================= */
+.boton-mapa {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: #526b80;
+  border: 1px solid #526b80;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.boton-mapa:hover {
+  background-color: #526b80;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(82, 107, 128, 0.2);
+}
+
+/* Ajuste para celulares */
+@media (max-width: 768px) {
+  .boton-mapa {
+    font-size: 0.8rem;
+    padding: 8px 15px;
+  }
+}
