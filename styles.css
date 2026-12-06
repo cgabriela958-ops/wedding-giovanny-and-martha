@@ -718,3 +718,35 @@
   width: 100% !important;
   max-width: 100% !important;
 }
+
+/* =========================================
+   IMÁGENES PARA EL CÓDIGO DE VESTUARIO
+   ========================================= */
+.imagen-dress-code {
+  display: block;
+  max-width: 100%;
+  width: 300px; /* Tamaño ideal para que se vean los detalles */
+  height: auto;
+  margin: 20px auto 10px auto; /* Centrada */
+  
+  /* Un pequeño borde para darle un toque de foto */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+  
+  /* Animación de movimiento */
+  animation: respirar 5s ease-in-out infinite;
+}
+
+/* Animación muy sutil para que no distraiga de la lectura */
+@keyframes respirar {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); } /* Crece solo un 2% */
+}
+
+/* Ajuste para celulares */
+@media (max-width: 768px) {
+  .imagen-dress-code {
+    width: 100%; /* En celular ocupa todo el ancho disponible de la tarjeta */
+    max-width: 280px;
+  }
+}
