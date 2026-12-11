@@ -783,45 +783,54 @@
 }
 
 /* =========================================
-   GALERÍA DE FOTOS (Mosaico de 9 fotos)
+   GALERÍA DE FOTOS MEJORADA
    ========================================= */
 .galeria-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* 2 columnas en celular */
-  gap: 10px; /* Espacio entre fotos */
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px; 
   max-width: 600px;
   margin: 30px auto;
+  padding: 10px;
 }
 
+/* Marco estilo Polaroid */
 .foto-galeria {
   width: 100%;
-  height: 180px; /* Altura uniforme */
-  object-fit: cover; /* Recorta sin deformar */
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 200px; 
+  object-fit: cover; 
+  background-color: #fffdf9; /* Fondo tipo papel */
+  padding: 8px; /* Margen blanco */
+  border-radius: 4px; /* Esquinas menos redondeadas para parecer foto */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08); /* Sombra elegante */
+  transition: all 0.4s ease; /* Transición suave */
+  cursor: pointer;
 }
 
-/* Efecto al tocar/pasar el mouse */
+/* Efecto mágico al tocar o pasar el mouse */
 .foto-galeria:hover {
-  transform: scale(1.05);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-  z-index: 2; /* Para que resalte */
+  transform: scale(1.08) rotate(2deg); /* Se agranda y gira un poquito */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  z-index: 10; /* Hace que resalte sobre las demás */
+}
+
+/* Efecto para que las demás fotos se opaquen un poco */
+.galeria-grid:hover .foto-galeria:not(:hover) {
+  opacity: 0.6;
+  filter: grayscale(20%); /* Un toque de blanco y negro */
 }
 
 /* En computadora, 3 columnas perfectas */
 @media (min-width: 700px) {
   .galeria-grid {
     grid-template-columns: repeat(3, 1fr); 
-    gap: 15px;
+    gap: 20px;
   }
   .foto-galeria {
-    height: 200px; 
+    height: 220px; 
   }
-}
-
-/* Hace que la foto del centro resalte en computadora */
-@media (min-width: 700px) {
+  
+  /* La foto del centro resalta */
   .foto-galeria:nth-child(5) {
     grid-column: span 2; 
     grid-row: span 2;    
@@ -829,10 +838,10 @@
   }
 }
 
-/* Ajuste para que la última foto ocupe todo el ancho en celular */
+/* En celular, la última foto ocupa todo el ancho */
 @media (max-width: 768px) {
   .foto-galeria:last-child {
-    grid-column: span 2; /* Ocupa las 2 columnas */
-    height: 250px; /* Un poquito más alta para que luzca */
+    grid-column: span 2; 
+    height: 250px;
   }
 }
