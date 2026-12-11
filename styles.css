@@ -845,3 +845,14 @@
     height: 250px;
   }
 }
+
+/* Mariposa en la galería */
+.mariposa-galeria {
+  position: absolute;
+  top: 20px; /* Ajusta según dónde quieras que se pose */
+  right: 25%;
+  width: 40px;
+  z-index: 5;
+  pointer-events: none;
+  animation: aletear-mariposa 3s ease-in-out infinite;
+}
