@@ -823,8 +823,16 @@
 /* Hace que la foto del centro resalte en computadora */
 @media (min-width: 700px) {
   .foto-galeria:nth-child(5) {
-    grid-column: span 2; /* Ocupa el espacio de 2 columnas */
-    grid-row: span 2;    /* Ocupa el espacio de 2 filas */
-    height: 100%;        /* Se ajusta al nuevo tamaño */
+    grid-column: span 2; 
+    grid-row: span 2;    
+    height: 100%;        
+  }
+}
+
+/* Ajuste para que la última foto ocupe todo el ancho en celular */
+@media (max-width: 768px) {
+  .foto-galeria:last-child {
+    grid-column: span 2; /* Ocupa las 2 columnas */
+    height: 250px; /* Un poquito más alta para que luzca */
   }
 }
